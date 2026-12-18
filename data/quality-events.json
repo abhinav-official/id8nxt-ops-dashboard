@@ -1,0 +1,7 @@
+[
+  {"rawIndex":37,"service":"media-resize","date":"2026-10-05","flag":"missing"},
+  {"rawIndex":66,"service":"search","date":"2026-10-09","flag":"negative"},
+  {"rawIndex":90,"service":"payments-api","date":"2026-10-12","flag":"duplicate"},
+  {"rawIndex":113,"service":"auth-api","date":"2026-10-15","flag":"missing"},
+  {"rawIndex":151,"service":"Payments-API","date":"2026-10-19","flag":"unknown_service"}
+]

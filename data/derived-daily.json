@@ -1,0 +1,1684 @@
+{
+  "meta": {
+    "rawSha256": "b819e48538d09905f4a7a8b7c9cafab2da390ae0dc642480c698ec87220412c3",
+    "rawRows": 241,
+    "derivedRows": 236,
+    "grain": "service × UTC calendar day",
+    "dateRange": {
+      "from": "2026-10-01",
+      "to": "2026-10-30"
+    },
+    "services": [
+      "auth-api",
+      "ledger",
+      "media-resize",
+      "notifications",
+      "payments-api",
+      "reports",
+      "search",
+      "web-gateway"
+    ],
+    "rowsSha256": "df538494feea18e4e5edd604f61afa2978f8c0f9bf12c16db682972656bb0a87",
+    "affectedRows": 5,
+    "excludedRows": 5,
+    "retainedRows": 236,
+    "usageUnit": "requests",
+    "errorUnit": "errors per event row (daily mean)",
+    "outlierPolicy": "Per-service request IQR, 1.5 × IQR; flag and retain",
+    "canonicalization": "UTF-8 compact JSON, recursively sorted object keys; array order preserved"
+  },
+  "rows": [
+    {
+      "service": "auth-api",
+      "date": "2026-10-01",
+      "usage": 179502,
+      "error": 263,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-02",
+      "usage": 181766,
+      "error": 406,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-03",
+      "usage": 98257,
+      "error": 179,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-04",
+      "usage": 98604,
+      "error": 227,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-05",
+      "usage": 182415,
+      "error": 295,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-06",
+      "usage": 176966,
+      "error": 359,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-07",
+      "usage": 175030,
+      "error": 292,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-08",
+      "usage": 163712,
+      "error": 291,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-09",
+      "usage": 162174,
+      "error": 306,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-10",
+      "usage": 111386,
+      "error": 247,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-11",
+      "usage": 104047,
+      "error": 259,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-12",
+      "usage": 168828,
+      "error": 321,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-13",
+      "usage": 175309,
+      "error": 276,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-14",
+      "usage": 192331,
+      "error": 404,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-16",
+      "usage": 164220,
+      "error": 323,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-17",
+      "usage": 102212,
+      "error": 243,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-18",
+      "usage": 108936,
+      "error": 236,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-19",
+      "usage": 177631,
+      "error": 322,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-20",
+      "usage": 170418,
+      "error": 420,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-21",
+      "usage": 167836,
+      "error": 401,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-22",
+      "usage": 173861,
+      "error": 299,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-23",
+      "usage": 188534,
+      "error": 474,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-24",
+      "usage": 103173,
+      "error": 155,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-25",
+      "usage": 112974,
+      "error": 238,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-26",
+      "usage": 189766,
+      "error": 466,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-27",
+      "usage": 196672,
+      "error": 506,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-28",
+      "usage": 189361,
+      "error": 371,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-29",
+      "usage": 180246,
+      "error": 365,
+      "flags": []
+    },
+    {
+      "service": "auth-api",
+      "date": "2026-10-30",
+      "usage": 177806,
+      "error": 439,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-01",
+      "usage": 63082,
+      "error": 152,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-02",
+      "usage": 65822,
+      "error": 94,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-03",
+      "usage": 45653,
+      "error": 109,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-04",
+      "usage": 44773,
+      "error": 65,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-05",
+      "usage": 65125,
+      "error": 155,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-06",
+      "usage": 74278,
+      "error": 157,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-07",
+      "usage": 67722,
+      "error": 108,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-08",
+      "usage": 76071,
+      "error": 166,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-09",
+      "usage": 68907,
+      "error": 136,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-10",
+      "usage": 40068,
+      "error": 77,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-11",
+      "usage": 42726,
+      "error": 91,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-12",
+      "usage": 64685,
+      "error": 123,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-13",
+      "usage": 66661,
+      "error": 144,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-14",
+      "usage": 63564,
+      "error": 115,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-15",
+      "usage": 64788,
+      "error": 163,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-16",
+      "usage": 74697,
+      "error": 118,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-17",
+      "usage": 38773,
+      "error": 58,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-18",
+      "usage": 42518,
+      "error": 64,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-19",
+      "usage": 68691,
+      "error": 172,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-20",
+      "usage": 70342,
+      "error": 151,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-21",
+      "usage": 69024,
+      "error": 144,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-22",
+      "usage": 66913,
+      "error": 132,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-23",
+      "usage": 75152,
+      "error": 139,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-24",
+      "usage": 43113,
+      "error": 93,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-25",
+      "usage": 43261,
+      "error": 109,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-26",
+      "usage": 71946,
+      "error": 127,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-27",
+      "usage": 76406,
+      "error": 115,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-28",
+      "usage": 71468,
+      "error": 183,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-29",
+      "usage": 66091,
+      "error": 167,
+      "flags": []
+    },
+    {
+      "service": "ledger",
+      "date": "2026-10-30",
+      "usage": 64199,
+      "error": 116,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-01",
+      "usage": 57844,
+      "error": 540,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-02",
+      "usage": 58711,
+      "error": 606,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-03",
+      "usage": 32842,
+      "error": 251,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-04",
+      "usage": 32677,
+      "error": 321,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-06",
+      "usage": 51912,
+      "error": 321,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-07",
+      "usage": 52454,
+      "error": 446,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-08",
+      "usage": 51329,
+      "error": 415,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-09",
+      "usage": 53815,
+      "error": 503,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-10",
+      "usage": 33440,
+      "error": 211,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-11",
+      "usage": 32672,
+      "error": 212,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-12",
+      "usage": 59891,
+      "error": 426,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-13",
+      "usage": 50511,
+      "error": 468,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-14",
+      "usage": 50322,
+      "error": 426,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-15",
+      "usage": 51882,
+      "error": 466,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-16",
+      "usage": 60295,
+      "error": 571,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-17",
+      "usage": 36127,
+      "error": 280,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-18",
+      "usage": 35897,
+      "error": 203,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-19",
+      "usage": 57891,
+      "error": 517,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-20",
+      "usage": 54691,
+      "error": 446,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-21",
+      "usage": 52066,
+      "error": 387,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-22",
+      "usage": 53401,
+      "error": 538,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-23",
+      "usage": 52628,
+      "error": 472,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-24",
+      "usage": 33736,
+      "error": 194,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-25",
+      "usage": 30133,
+      "error": 183,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-26",
+      "usage": 55187,
+      "error": 546,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-27",
+      "usage": 60240,
+      "error": 412,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-28",
+      "usage": 56050,
+      "error": 541,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-29",
+      "usage": 56828,
+      "error": 355,
+      "flags": []
+    },
+    {
+      "service": "media-resize",
+      "date": "2026-10-30",
+      "usage": 56335,
+      "error": 435,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-01",
+      "usage": 371558,
+      "error": 1097,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-02",
+      "usage": 432164,
+      "error": 1121,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-03",
+      "usage": 228022,
+      "error": 702,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-04",
+      "usage": 227690,
+      "error": 751,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-05",
+      "usage": 406059,
+      "error": 1115,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-06",
+      "usage": 406570,
+      "error": 1341,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-07",
+      "usage": 379075,
+      "error": 1450,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-08",
+      "usage": 372879,
+      "error": 1412,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-09",
+      "usage": 408539,
+      "error": 1319,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-10",
+      "usage": 238717,
+      "error": 668,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-11",
+      "usage": 230343,
+      "error": 858,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-12",
+      "usage": 380973,
+      "error": 925,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-13",
+      "usage": 374624,
+      "error": 1169,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-14",
+      "usage": 401665,
+      "error": 1370,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-15",
+      "usage": 390152,
+      "error": 1284,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-16",
+      "usage": 399391,
+      "error": 1335,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-17",
+      "usage": 227964,
+      "error": 671,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-18",
+      "usage": 248162,
+      "error": 958,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-19",
+      "usage": 393441,
+      "error": 1198,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-20",
+      "usage": 423757,
+      "error": 1463,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-21",
+      "usage": 420109,
+      "error": 1350,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-22",
+      "usage": 429304,
+      "error": 1228,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-23",
+      "usage": 389397,
+      "error": 1367,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-24",
+      "usage": 221818,
+      "error": 727,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-25",
+      "usage": 246455,
+      "error": 654,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-26",
+      "usage": 364390,
+      "error": 998,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-27",
+      "usage": 373646,
+      "error": 1273,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-28",
+      "usage": 392835,
+      "error": 1311,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-29",
+      "usage": 427513,
+      "error": 1533,
+      "flags": []
+    },
+    {
+      "service": "notifications",
+      "date": "2026-10-30",
+      "usage": 374486,
+      "error": 828,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-01",
+      "usage": 96720,
+      "error": 434,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-02",
+      "usage": 91644,
+      "error": 393,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-03",
+      "usage": 55714,
+      "error": 182,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-04",
+      "usage": 54341,
+      "error": 157,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-05",
+      "usage": 95522,
+      "error": 406,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-06",
+      "usage": 84991,
+      "error": 271,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-07",
+      "usage": 92781,
+      "error": 442,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-08",
+      "usage": 83227,
+      "error": 333,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-09",
+      "usage": 95197,
+      "error": 488,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-10",
+      "usage": 58854,
+      "error": 279,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-11",
+      "usage": 49101,
+      "error": 189,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-12",
+      "usage": 92895,
+      "error": 280,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-13",
+      "usage": 90260,
+      "error": 435,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-14",
+      "usage": 89456,
+      "error": 378,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-15",
+      "usage": 90536,
+      "error": 270,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-16",
+      "usage": 96087,
+      "error": 462,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-17",
+      "usage": 55936,
+      "error": 191,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-18",
+      "usage": 53763,
+      "error": 223,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-19",
+      "usage": 95398,
+      "error": 445,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-20",
+      "usage": 87321,
+      "error": 408,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-21",
+      "usage": 98614,
+      "error": 338,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-22",
+      "usage": 93051,
+      "error": 427,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-23",
+      "usage": 90938,
+      "error": 382,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-24",
+      "usage": 58266,
+      "error": 298,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-25",
+      "usage": 49761,
+      "error": 245,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-26",
+      "usage": 94312,
+      "error": 306,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-27",
+      "usage": 89670,
+      "error": 366,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-28",
+      "usage": 83971,
+      "error": 320,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-29",
+      "usage": 94708,
+      "error": 303,
+      "flags": []
+    },
+    {
+      "service": "payments-api",
+      "date": "2026-10-30",
+      "usage": 87903,
+      "error": 440,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-01",
+      "usage": 11071,
+      "error": 131,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-02",
+      "usage": 12268,
+      "error": 137,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-03",
+      "usage": 6626,
+      "error": 52,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-04",
+      "usage": 7711,
+      "error": 73,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-05",
+      "usage": 10894,
+      "error": 97,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-06",
+      "usage": 12502,
+      "error": 110,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-07",
+      "usage": 12746,
+      "error": 114,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-08",
+      "usage": 11237,
+      "error": 144,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-09",
+      "usage": 12120,
+      "error": 113,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-10",
+      "usage": 7248,
+      "error": 64,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-11",
+      "usage": 7402,
+      "error": 53,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-12",
+      "usage": 11450,
+      "error": 108,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-13",
+      "usage": 12517,
+      "error": 158,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-14",
+      "usage": 11170,
+      "error": 122,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-15",
+      "usage": 12382,
+      "error": 98,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-16",
+      "usage": 11261,
+      "error": 121,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-17",
+      "usage": 7352,
+      "error": 90,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-18",
+      "usage": 7406,
+      "error": 62,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-19",
+      "usage": 13052,
+      "error": 139,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-20",
+      "usage": 10839,
+      "error": 111,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-21",
+      "usage": 11499,
+      "error": 88,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-22",
+      "usage": 10968,
+      "error": 140,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-23",
+      "usage": 12116,
+      "error": 110,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-24",
+      "usage": 7651,
+      "error": 57,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-25",
+      "usage": 7694,
+      "error": 79,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-26",
+      "usage": 12012,
+      "error": 139,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-27",
+      "usage": 12141,
+      "error": 102,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-28",
+      "usage": 12369,
+      "error": 96,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-29",
+      "usage": 11592,
+      "error": 90,
+      "flags": []
+    },
+    {
+      "service": "reports",
+      "date": "2026-10-30",
+      "usage": 10844,
+      "error": 111,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-01",
+      "usage": 283862,
+      "error": 2192,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-02",
+      "usage": 248392,
+      "error": 1837,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-03",
+      "usage": 142813,
+      "error": 772,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-04",
+      "usage": 170818,
+      "error": 1330,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-05",
+      "usage": 284678,
+      "error": 1832,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-06",
+      "usage": 258539,
+      "error": 1124,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-07",
+      "usage": 247163,
+      "error": 1185,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-08",
+      "usage": 259750,
+      "error": 2008,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-10",
+      "usage": 141098,
+      "error": 605,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-11",
+      "usage": 159569,
+      "error": 1024,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-12",
+      "usage": 248611,
+      "error": 1607,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-13",
+      "usage": 241912,
+      "error": 1398,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-14",
+      "usage": 272924,
+      "error": 1640,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-15",
+      "usage": 285032,
+      "error": 1560,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-16",
+      "usage": 241934,
+      "error": 1542,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-17",
+      "usage": 170185,
+      "error": 1293,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-18",
+      "usage": 155085,
+      "error": 729,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-19",
+      "usage": 243071,
+      "error": 1056,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-20",
+      "usage": 282377,
+      "error": 1764,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-21",
+      "usage": 285654,
+      "error": 2826,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-22",
+      "usage": 234474,
+      "error": 2833,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-23",
+      "usage": 234722,
+      "error": 2994,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-24",
+      "usage": 153958,
+      "error": 2104,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-25",
+      "usage": 143164,
+      "error": 2725,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-26",
+      "usage": 243577,
+      "error": 5558,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-27",
+      "usage": 250641,
+      "error": 7811,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-28",
+      "usage": 259247,
+      "error": 5561,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-29",
+      "usage": 237156,
+      "error": 8486,
+      "flags": []
+    },
+    {
+      "service": "search",
+      "date": "2026-10-30",
+      "usage": 276439,
+      "error": 9911,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-01",
+      "usage": 620311,
+      "error": 483,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-02",
+      "usage": 588223,
+      "error": 708,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-03",
+      "usage": 388812,
+      "error": 456,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-04",
+      "usage": 335464,
+      "error": 324,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-05",
+      "usage": 625322,
+      "error": 565,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-06",
+      "usage": 578941,
+      "error": 441,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-07",
+      "usage": 572679,
+      "error": 549,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-08",
+      "usage": 559688,
+      "error": 424,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-09",
+      "usage": 665557,
+      "error": 847,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-10",
+      "usage": 340988,
+      "error": 430,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-11",
+      "usage": 368653,
+      "error": 271,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-12",
+      "usage": 578783,
+      "error": 544,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-13",
+      "usage": 656737,
+      "error": 513,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-14",
+      "usage": 596060,
+      "error": 598,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-15",
+      "usage": 564967,
+      "error": 678,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-16",
+      "usage": 656110,
+      "error": 664,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-17",
+      "usage": 383147,
+      "error": 279,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-18",
+      "usage": 346739,
+      "error": 444,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-20",
+      "usage": 583390,
+      "error": 626,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-21",
+      "usage": 650802,
+      "error": 790,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-22",
+      "usage": 677548,
+      "error": 676,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-23",
+      "usage": 599343,
+      "error": 596,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-24",
+      "usage": 389004,
+      "error": 475,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-25",
+      "usage": 365475,
+      "error": 415,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-26",
+      "usage": 562727,
+      "error": 478,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-27",
+      "usage": 638611,
+      "error": 716,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-28",
+      "usage": 642678,
+      "error": 612,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-29",
+      "usage": 677267,
+      "error": 807,
+      "flags": []
+    },
+    {
+      "service": "web-gateway",
+      "date": "2026-10-30",
+      "usage": 645155,
+      "error": 604,
+      "flags": []
+    }
+  ]
+}

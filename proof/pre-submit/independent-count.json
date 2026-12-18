@@ -1,0 +1,21 @@
+{
+  "rawRows": 241,
+  "derivedRows": 236,
+  "affectedRows": 5,
+  "counts": {
+    "missing": 2,
+    "negative": 1,
+    "duplicate": 1,
+    "unknown_service": 1
+  },
+  "checks": {
+    "rawHash": true,
+    "rowsHash": true,
+    "dailyMatches": true,
+    "rawCount": true,
+    "affectedCount": true,
+    "cleanPercent": true,
+    "serviceCount": true
+  },
+  "pass": true
+}

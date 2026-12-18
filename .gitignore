@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/raw-dataset.json
+*.log
+.DS_Store

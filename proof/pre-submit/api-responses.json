@@ -1,0 +1,294 @@
+[
+  {
+    "path": "/api/health",
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "services": 8
+    }
+  },
+  {
+    "path": "/api/summary",
+    "status": 200,
+    "body": {
+      "attentionCount": 2,
+      "worstService": "auth-api",
+      "worstChangePercent": 5.6,
+      "worstLabel": "No clear worsening",
+      "cleanRowsPercent": 97.9,
+      "dataQualityIssues": 5,
+      "affectedRows": 5,
+      "totalRows": 241,
+      "insight": null,
+      "generatedAt": "2026-12-18T15:40:57.071Z"
+    }
+  },
+  {
+    "path": "/api/services",
+    "status": 200,
+    "body": [
+      {
+        "rank": 1,
+        "name": "search",
+        "status": "Attention",
+        "reason": "search error above p90 3 of last 3",
+        "recentMean": 257614,
+        "priorMean": 220884.2857142857,
+        "changePercent": 16.6,
+        "volume": 6656845,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": [
+          "negative"
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "ledger",
+        "status": "Attention",
+        "reason": "ledger error above p90 2 of last 3",
+        "recentMean": 67252.66666666667,
+        "priorMean": 63687.857142857145,
+        "changePercent": 5.6,
+        "volume": 1856519,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": []
+      },
+      {
+        "rank": 3,
+        "name": "web-gateway",
+        "status": "Stable",
+        "reason": "Within thresholds recent 3 vs prior 7",
+        "recentMean": 655033.3333333334,
+        "priorMean": 554787.1428571428,
+        "changePercent": 18.1,
+        "volume": 15859181,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": []
+      },
+      {
+        "rank": 4,
+        "name": "media-resize",
+        "status": "Stable",
+        "reason": "Within thresholds recent 3 vs prior 7",
+        "recentMean": 56404.333333333336,
+        "priorMean": 48198.71428571428,
+        "changePercent": 17,
+        "volume": 1421807,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": [
+          "missing"
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "notifications",
+        "status": "Stable",
+        "reason": "Within thresholds recent 3 vs prior 7",
+        "recentMean": 398278,
+        "priorMean": 349302.71428571426,
+        "changePercent": 14,
+        "volume": 10581698,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": []
+      },
+      {
+        "rank": 6,
+        "name": "auth-api",
+        "status": "Stable",
+        "reason": "Within thresholds recent 3 vs prior 7",
+        "recentMean": 182471,
+        "priorMean": 161830.85714285713,
+        "changePercent": 12.8,
+        "volume": 4573973,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": [
+          "missing"
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "reports",
+        "status": "Stable",
+        "reason": "Within thresholds recent 3 vs prior 7",
+        "recentMean": 11601.666666666666,
+        "priorMean": 10583,
+        "changePercent": 9.6,
+        "volume": 318140,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": []
+      },
+      {
+        "rank": 8,
+        "name": "payments-api",
+        "status": "Stable",
+        "reason": "Within thresholds recent 3 vs prior 7",
+        "recentMean": 88860.66666666667,
+        "priorMean": 82087.42857142857,
+        "changePercent": 8.3,
+        "volume": 2450938,
+        "presentDays": {
+          "recent": 3,
+          "prior": 7
+        },
+        "qualityFlags": [
+          "duplicate"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/api/usage?service=search&limit=5",
+    "status": 200,
+    "body": {
+      "rows": [
+        {
+          "service": "search",
+          "date": "2026-10-01",
+          "usage": 283862,
+          "error": 2192,
+          "flags": []
+        },
+        {
+          "service": "search",
+          "date": "2026-10-02",
+          "usage": 248392,
+          "error": 1837,
+          "flags": []
+        },
+        {
+          "service": "search",
+          "date": "2026-10-03",
+          "usage": 142813,
+          "error": 772,
+          "flags": []
+        },
+        {
+          "service": "search",
+          "date": "2026-10-04",
+          "usage": 170818,
+          "error": 1330,
+          "flags": []
+        },
+        {
+          "service": "search",
+          "date": "2026-10-05",
+          "usage": 284678,
+          "error": 1832,
+          "flags": []
+        }
+      ],
+      "total": 29,
+      "limit": 5,
+      "offset": 0,
+      "truncated": true
+    }
+  },
+  {
+    "path": "/api/usage?limit=5",
+    "status": 200,
+    "body": {
+      "rows": [
+        {
+          "service": "auth-api",
+          "date": "2026-10-01",
+          "usage": 179502,
+          "error": 263,
+          "flags": []
+        },
+        {
+          "service": "auth-api",
+          "date": "2026-10-02",
+          "usage": 181766,
+          "error": 406,
+          "flags": []
+        },
+        {
+          "service": "auth-api",
+          "date": "2026-10-03",
+          "usage": 98257,
+          "error": 179,
+          "flags": []
+        },
+        {
+          "service": "auth-api",
+          "date": "2026-10-04",
+          "usage": 98604,
+          "error": 227,
+          "flags": []
+        },
+        {
+          "service": "auth-api",
+          "date": "2026-10-05",
+          "usage": 182415,
+          "error": 295,
+          "flags": []
+        }
+      ],
+      "total": 236,
+      "limit": 5,
+      "offset": 0,
+      "truncated": true
+    }
+  },
+  {
+    "path": "/api/usage?limit=-1",
+    "status": 400,
+    "body": {
+      "error": {
+        "code": "VALIDATION",
+        "message": "limit must be 1 to 500 and offset a nonnegative integer"
+      }
+    }
+  },
+  {
+    "path": "/api/usage?service=unknown",
+    "status": 404,
+    "body": {
+      "error": {
+        "code": "NOT_FOUND",
+        "message": "Service not found"
+      }
+    }
+  },
+  {
+    "path": "/api/usage?from=2026-10-30&to=2026-10-01",
+    "status": 400,
+    "body": {
+      "error": {
+        "code": "VALIDATION",
+        "message": "from must be on or before to"
+      }
+    }
+  },
+  {
+    "path": "/api/missing",
+    "status": 404,
+    "body": {
+      "error": {
+        "code": "NOT_FOUND",
+        "message": "Endpoint not found"
+      }
+    }
+  }
+]

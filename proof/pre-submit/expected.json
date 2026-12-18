@@ -1,0 +1,336 @@
+{
+  "attentionCount": 2,
+  "worstService": "auth-api",
+  "worstChangePercent": 5.6,
+  "worstLabel": "No clear worsening",
+  "cleanRowsPercent": 97.9,
+  "dataQualityIssues": 5,
+  "affectedRows": 5,
+  "totalRows": 241,
+  "insight": null,
+  "services": [
+    {
+      "name": "search",
+      "status": "Attention",
+      "reason": "search error above p90 3 of last 3",
+      "recentMean": 257614,
+      "priorMean": 220884.2857142857,
+      "changePercent": 16.6,
+      "volume": 6656845,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [
+        "negative"
+      ],
+      "rank": 1
+    },
+    {
+      "name": "ledger",
+      "status": "Attention",
+      "reason": "ledger error above p90 2 of last 3",
+      "recentMean": 67252.66666666667,
+      "priorMean": 63687.857142857145,
+      "changePercent": 5.6,
+      "volume": 1856519,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [],
+      "rank": 2
+    },
+    {
+      "name": "web-gateway",
+      "status": "Stable",
+      "reason": "Within thresholds recent 3 vs prior 7",
+      "recentMean": 655033.3333333334,
+      "priorMean": 554787.1428571428,
+      "changePercent": 18.1,
+      "volume": 15859181,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [],
+      "rank": 3
+    },
+    {
+      "name": "media-resize",
+      "status": "Stable",
+      "reason": "Within thresholds recent 3 vs prior 7",
+      "recentMean": 56404.333333333336,
+      "priorMean": 48198.71428571428,
+      "changePercent": 17.0,
+      "volume": 1421807,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [
+        "missing"
+      ],
+      "rank": 4
+    },
+    {
+      "name": "notifications",
+      "status": "Stable",
+      "reason": "Within thresholds recent 3 vs prior 7",
+      "recentMean": 398278,
+      "priorMean": 349302.71428571426,
+      "changePercent": 14.0,
+      "volume": 10581698,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [],
+      "rank": 5
+    },
+    {
+      "name": "auth-api",
+      "status": "Stable",
+      "reason": "Within thresholds recent 3 vs prior 7",
+      "recentMean": 182471,
+      "priorMean": 161830.85714285713,
+      "changePercent": 12.8,
+      "volume": 4573973,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [
+        "missing"
+      ],
+      "rank": 6
+    },
+    {
+      "name": "reports",
+      "status": "Stable",
+      "reason": "Within thresholds recent 3 vs prior 7",
+      "recentMean": 11601.666666666666,
+      "priorMean": 10583,
+      "changePercent": 9.6,
+      "volume": 318140,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [],
+      "rank": 7
+    },
+    {
+      "name": "payments-api",
+      "status": "Stable",
+      "reason": "Within thresholds recent 3 vs prior 7",
+      "recentMean": 88860.66666666667,
+      "priorMean": 82087.42857142857,
+      "changePercent": 8.3,
+      "volume": 2450938,
+      "presentDays": {
+        "recent": 3,
+        "prior": 7
+      },
+      "qualityFlags": [
+        "duplicate"
+      ],
+      "rank": 8
+    }
+  ],
+  "meta": {
+    "rawSha256": "b819e48538d09905f4a7a8b7c9cafab2da390ae0dc642480c698ec87220412c3",
+    "rawRows": 241,
+    "derivedRows": 236,
+    "grain": "service × UTC calendar day",
+    "dateRange": {
+      "from": "2026-10-01",
+      "to": "2026-10-30"
+    },
+    "services": [
+      "auth-api",
+      "ledger",
+      "media-resize",
+      "notifications",
+      "payments-api",
+      "reports",
+      "search",
+      "web-gateway"
+    ],
+    "rowsSha256": "df538494feea18e4e5edd604f61afa2978f8c0f9bf12c16db682972656bb0a87",
+    "affectedRows": 5,
+    "excludedRows": 5,
+    "retainedRows": 236,
+    "usageUnit": "requests",
+    "errorUnit": "errors per event row (daily mean)",
+    "outlierPolicy": "Per-service request IQR, 1.5 × IQR; flag and retain",
+    "canonicalization": "UTF-8 compact JSON, recursively sorted object keys; array order preserved"
+  },
+  "thresholds": {
+    "endDate": "2026-10-30",
+    "recent": [
+      "2026-10-30",
+      "2026-10-28"
+    ],
+    "prior": [
+      "2026-10-27",
+      "2026-10-21"
+    ],
+    "baseline": [
+      "2026-10-27",
+      "2026-10-01"
+    ],
+    "errorBaseline": [
+      "2026-10-23",
+      "2026-10-01"
+    ],
+    "weekRecent": [
+      "2026-10-30",
+      "2026-10-24"
+    ],
+    "weekPrior": [
+      "2026-10-23",
+      "2026-10-17"
+    ],
+    "datasetMean": 185250.4279661017,
+    "perService": {
+      "auth-api": {
+        "usageMedian": 169623.0,
+        "errorP90": 405.8,
+        "errorDaysAboveP90": 1,
+        "usageAttention": false,
+        "errorAttention": false,
+        "iqrBounds": [
+          12066.0,
+          281154.0
+        ]
+      },
+      "ledger": {
+        "usageMedian": 65822,
+        "errorP90": 161.8,
+        "errorDaysAboveP90": 2,
+        "usageAttention": false,
+        "errorAttention": true,
+        "iqrBounds": [
+          20006.875,
+          100015.875
+        ]
+      },
+      "media-resize": {
+        "usageMedian": 51989.0,
+        "errorP90": 539.8,
+        "errorDaysAboveP90": 1,
+        "usageAttention": false,
+        "errorAttention": false,
+        "iqrBounds": [
+          5815.0,
+          86647.0
+        ]
+      },
+      "notifications": {
+        "usageMedian": 379075,
+        "errorP90": 1403.6000000000001,
+        "errorDaysAboveP90": 1,
+        "usageAttention": false,
+        "errorAttention": false,
+        "iqrBounds": [
+          85606.75,
+          596572.75
+        ]
+      },
+      "payments-api": {
+        "usageMedian": 90260,
+        "errorP90": 444.4,
+        "errorDaysAboveP90": 0,
+        "usageAttention": false,
+        "errorAttention": false,
+        "iqrBounds": [
+          21373.0,
+          137571.0
+        ]
+      },
+      "reports": {
+        "usageMedian": 11237,
+        "errorP90": 139.8,
+        "errorDaysAboveP90": 0,
+        "usageAttention": false,
+        "errorAttention": false,
+        "iqrBounds": [
+          3028.875,
+          17599.875
+        ]
+      },
+      "search": {
+        "usageMedian": 243324.0,
+        "errorP90": 2762.6000000000013,
+        "errorDaysAboveP90": 3,
+        "usageAttention": false,
+        "errorAttention": true,
+        "iqrBounds": [
+          37420.0,
+          393148.0
+        ]
+      },
+      "web-gateway": {
+        "usageMedian": 578862.0,
+        "errorP90": 705.0000000000001,
+        "errorDaysAboveP90": 1,
+        "usageAttention": false,
+        "errorAttention": false,
+        "iqrBounds": [
+          8493.0,
+          1023189.0
+        ]
+      }
+    }
+  },
+  "quality": {
+    "excludedByFlag": {
+      "missing": 2,
+      "negative": 1,
+      "duplicate": 1,
+      "unknown_service": 1
+    },
+    "affectedRawIndexesZeroBased": [
+      37,
+      66,
+      90,
+      113,
+      151
+    ]
+  },
+  "api": {
+    "health": "/api/health",
+    "summary": "/api/summary",
+    "services": "/api/services",
+    "usage": "/api/usage",
+    "usageExample": "/api/usage?service=search&limit=5",
+    "defaultLimit": 500,
+    "defaultOffset": 0,
+    "errors": {
+      "VALIDATION": 400,
+      "NOT_FOUND": 404
+    }
+  },
+  "tests": [
+    "raw hash and row reconciliation",
+    "schema and type validation",
+    "duplicate exclusion",
+    "missing exclusion",
+    "invalid date exclusion",
+    "negative exclusion",
+    "unknown service exclusion",
+    "IQR outlier retention",
+    "UTC daily usage sum",
+    "daily error mean",
+    "window boundaries",
+    "baseline median minimum",
+    "linear p90 minimum",
+    "usage attention threshold",
+    "error attention threshold",
+    "zero prior and insufficient data",
+    "ranking and worst week",
+    "API validation and pagination"
+  ],
+  "rounding": "Percentages to one decimal; API tolerance 0.01"
+}
